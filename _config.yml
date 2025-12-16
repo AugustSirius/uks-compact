@@ -1,0 +1,12 @@
+title: UKS 精简版
+description: 通用知识系统 - 精简版
+baseurl: "/uks-compact"
+url: "https://augustsirius.github.io"
+
+theme: minima
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  syntax_highlighter: rouge
